@@ -19,12 +19,23 @@ export default defineConfig(({ mode }) => ({
       prerender: {
         routes: [
           "/",
+          "/collection",
+          "/lookbook",
+          "/about",
+          "/checkout",
           ...[
             "harbour-coat",
             "cellar-trench",
             "chalk-shirt",
             "night-blazer",
             "moss-overshirt",
+            "monolith-hoodie",
+            "atelier-tee",
+            "pleat-trouser",
+            "selvedge-denim",
+            "monolith-derby",
+            "travertine-tote",
+            "merino-knit",
           ].map((s) => `/products/${s}`),
         ],
         sitemap: { host: "https://example.com" },

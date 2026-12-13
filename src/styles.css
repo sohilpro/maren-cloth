@@ -1,15 +1,38 @@
-@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap');
 @import 'tailwindcss';
 @import 'lenis/dist/lenis.css';
 
 @theme {
   --color-studio: #c6ccc3;
   --color-ink: #171a1c;
+  --color-obsidian: #0e1011;
   --color-cobalt: #2338b8;
   --color-oxblood: #5c1724;
+  --color-moss: #4d5a3a;
   --color-chalk: #eef0ea;
+  --color-stone: #b6bbb0;
   --font-sans: 'Bricolage Grotesque', 'Arial Narrow', sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 }
 
-body { @apply bg-studio text-ink font-sans antialiased; }
-:focus-visible { outline: 2px solid var(--color-cobalt); outline-offset: 4px; }
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  @apply bg-studio text-ink font-sans antialiased selection:bg-ink selection:text-chalk;
+  overflow-x: clip;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-cobalt);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

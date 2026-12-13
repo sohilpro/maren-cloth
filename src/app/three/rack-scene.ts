@@ -48,7 +48,7 @@ export function createRackScene(
   scene.add(rail);
 
   const items = products.map((p, i) => {
-    const group = createGarment(p.color, LENGTHS[i % LENGTHS.length], i * 2.3);
+    const group = createGarment(p.color, LENGTHS[i % LENGTHS.length], i * 2.3, p.garmentType);
     dress(group, p.slug, LENGTHS[i % LENGTHS.length]);
     group.userData['index'] = i;
     group.position.set((i - (products.length - 1) / 2) * GAP, 1.3, 0);
